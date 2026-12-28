@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:07:03.223508+00:00",
+  "generated_at": "2026-12-28T09:44:01.344339+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -13,34 +13,36 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1996,
-      "added": 935
+      "received": 1994,
+      "added": 1023
     },
     {
       "name": "awesome-vpn/awesome-vpn",
       "url": "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "received": 42,
+      "added": 36
     },
     {
       "name": "vxiaov/free_proxies",
       "url": "https://raw.githubusercontent.com/vxiaov/free_proxies/main/clash/clash.provider.yaml",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "received": 28,
+      "added": 28
     },
     {
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
       "received": 608,
-      "added": 555
+      "added": 554
     },
     {
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
       "received": 228,
-      "added": 180
+      "added": 168
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -52,8 +54,9 @@
     {
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "received": 225,
+      "added": 3
     },
     {
       "name": "NiceVPN123/NiceVPN",
@@ -65,8 +68,9 @@
     {
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "received": 228,
+      "added": 3
     }
   ]
 }
